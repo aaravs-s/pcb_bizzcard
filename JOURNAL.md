@@ -19,7 +19,6 @@ after that I also created the bom.csv
 
 **Total time spent: 2 hours**
 
-# NFC PCB Business Card
 
 ### The concept
 
