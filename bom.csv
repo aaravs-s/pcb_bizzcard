@@ -1,0 +1,6 @@
+Ref,Part,Price each,Buy
+U1,NXP NT3H2111 NFC chip,$0.5487,https://www.lcsc.com/product-detail/C710403.html
+C1,"15 pF capacitor, 0402",$0.0018,https://www.lcsc.com/product-detail/C1548.html
+C2,"220 nF capacitor, 0402",$0.0081,https://www.lcsc.com/product-detail/C16772.html
+R1,"47 ohm resistor, 0402",$0.0012,https://www.lcsc.com/product-detail/C25118.html
+D1,"Red LED, 0603",$0.0077,https://www.lcsc.com/product-detail/C2286.html
